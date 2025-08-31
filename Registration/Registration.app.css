@@ -1,0 +1,37 @@
+body{
+    background-color: hsl(143, 100%, 49%);
+    justify-content : center   ;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+}
+.d-body{
+    margin: 0 ;
+    background-color: hsl(143, 100%, 49%);
+    height: 387px;
+}
+.f-f{
+    border-radius: 10px;
+    border: 35px;
+    background-color: white;
+    width: 270px;
+    height: 350px;
+}
+.f-f-d{
+    padding-top: 15px;
+    width: 270px;
+}
+.d-i{
+    border-color: #e7e7e7;
+    border-style: double; 
+    border-radius: 5px;
+    width: 255px;
+    height: 25px;
+}
+.f-i{
+     justify-content : center   ;
+    align-items: center;
+    margin: 0;
+    display: flex;
+}
